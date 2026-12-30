@@ -119,4 +119,4 @@ This project is licensed under the MIT License. See the [LICENSE](./LICENSE) fil
 ---
 
 ## Acknowledgements
-Developed by **Alicia Goh (EF361)**, an exceptional AI and Software Engineer, this project reflects best practices in transparent, auditable, and precision-focused software engineering.
+Developed by **Jiro (EF361)**, an exceptional AI and Software Engineer, this project reflects best practices in transparent, auditable, and precision-focused software engineering.
